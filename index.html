@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ثبت‌نام اعتکاف پسران تربت‌جام | دبیرستان شهید صیاد شیرازی</title>
+<meta name="description" content="سامانه ثبت‌نام اعتکاف پسران تربت‌جام">
+<style>
+:root{--deep:#102d35;--green:#24554b;--gold:#c7a45b;--cream:#f6f5ef;--ink:#20343a;--muted:#6d7e80}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font-family:Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.9}
+.hero{background:radial-gradient(circle at 18% 18%,#39705d 0,transparent 30%),linear-gradient(135deg,#102d35,#173f3d);color:white;padding:48px 18px 56px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"۞";position:absolute;font-size:230px;color:#ffffff0b;left:3%;top:-90px}.hero:before{content:"۞";position:absolute;font-size:150px;color:#ffffff0b;right:5%;bottom:-80px}
+.kicker{color:#e2c77f;font-size:13px}.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.5;margin:12px 0}.hero p{color:#e3e9e4;margin:0 auto;max-width:620px}
+.wrap{max-width:920px;margin:-24px auto 40px;padding:0 15px;position:relative}.panel{background:#fff;border-radius:22px;box-shadow:0 14px 45px #173f3d18;padding:clamp(18px,4vw,34px)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}.tab{border:1px solid #dce5df;border-radius:15px;padding:13px;background:#f8faf8;color:var(--green);font:inherit;font-weight:bold;cursor:pointer}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+h2{font-size:21px;color:var(--deep);margin:0 0 3px}.sub{font-size:13px;color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:5px}.full{grid-column:1/-1}label{font-size:14px;font-weight:bold}
+input,select{width:100%;padding:13px;border:1px solid #d7e0dc;border-radius:11px;background:white;font:inherit;color:var(--ink);outline:none}input:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px #24554b15}
+.hint{font-size:11px;color:var(--muted)}.venue{margin-top:16px;padding:12px 15px;border-radius:12px;background:#f0f5f1;border:1px solid #dce8df;color:var(--green);font-size:13px}
+.consent{display:flex;align-items:flex-start;gap:9px;margin-top:18px;font-size:12px;color:#53676a}.consent input{width:18px;margin-top:5px;flex:none}
+.btn{width:100%;padding:14px;border:0;border-radius:13px;background:linear-gradient(110deg,#24554b,#173c37);color:white;font:inherit;font-weight:bold;font-size:16px;cursor:pointer;margin-top:20px}.btn:disabled{opacity:.55;cursor:wait}
+.notice{margin-top:16px;padding:13px 15px;border-radius:12px;background:#fff8e9;border:1px solid #efdfb9;color:#6b5425;font-size:12px}
+#status{display:none;margin-top:15px;padding:13px;border-radius:12px;font-size:13px}#status.ok{display:block;background:#edf6ef;color:#24554b}#status.err{display:block;background:#fff0ee;color:#8a3026}
+.admin{margin-top:28px;border-top:1px solid #e6ece8;padding-top:22px}.admin summary{cursor:pointer;color:var(--green);font-weight:bold}.adminbox{margin-top:14px;padding:16px;background:#f8faf8;border-radius:14px}.adminrow{display:flex;gap:10px;flex-wrap:wrap}.adminrow>*{flex:1;min-width:170px}.smallbtn{padding:10px 14px;border:1px solid #cbd9d1;border-radius:10px;background:white;color:var(--green);font:inherit;cursor:pointer}.smallbtn.primary{background:var(--green);color:white}.hidden{display:none!important}.tablewrap{overflow:auto;margin-top:15px}table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}td,th{padding:9px;border-bottom:1px solid #e2e9e4;text-align:right}th{background:#edf3ee}
+footer{text-align:center;color:#718087;font-size:12px;padding:0 15px 28px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.full{grid-column:auto}.tabs{gap:8px}.tab{padding:11px 5px;font-size:14px}.adminrow{display:grid}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="kicker">فرصتی برای آرامش، بندگی و خودسازی</div><h1>اعتکاف پسران تربت‌جام</h1><p>خلوتی آگاهانه با خدا؛ آغاز یک تجربه معنوی و به‌یادماندنی</p></header>
+<main class="wrap"><section class="panel">
+<div class="tabs"><button class="tab active" type="button" data-faith="اهل سنت">اهل سنت</button><button class="tab" type="button" data-faith="اهل تشیع">اهل تشیع</button></div>
+<h2>فرم ثبت‌نام</h2><p class="sub">لطفاً اطلاعات را با دقت وارد کنید. ستاره‌دارها الزامی هستند.</p>
+<form id="regForm">
+<div class="grid">
+<div class="field full"><label for="fullname">نام و نام خانوادگی *</label><input id="fullname" maxlength="100" required autocomplete="name" placeholder="نام کامل دانش‌آموز"></div>
+<div class="field"><label for="national">کد ملی *</label><input id="national" inputmode="numeric" maxlength="10" minlength="10" pattern="[0-9۰-۹]{10}" required autocomplete="off" placeholder="۱۰ رقم" title="کد ملی باید دقیقاً ۱۰ رقم باشد."><span class="hint">واردکردن کد ملی ۱۰ رقمی الزامی است.</span></div>
+<div class="field"><label for="birth">تاریخ تولد *</label><input id="birth" maxlength="10" minlength="10" pattern="[0-9۰-۹]{4}/[0-9۰-۹]{2}/[0-9۰-۹]{2}" required inputmode="numeric" placeholder="مثلاً ۱۳۹۱/۰۵/۲۰" title="تاریخ تولد را به شکل سال/ماه/روز وارد کنید."></div>
+<div class="field"><label for="faith">مذهب</label><input id="faith" value="اهل سنت" readonly></div>
+<div class="field"><label for="grade">پایه تحصیلی *</label><select id="grade" required><option value="">انتخاب پایه</option><option>هفتم</option><option>هشتم</option><option>نهم</option></select></div>
+</div>
+<div class="venue" id="venue">محل برگزاری پایه هفتم و هشتم پس از نهایی‌شدن اعلام می‌شود.</div>
+<label class="consent"><input id="guardian" type="checkbox" required><span>ولی قانونی/والدین از ثبت اطلاعات و درخواست ثبت‌نام آگاه‌اند و با آن موافقت دارند. *</span></label>
+<button class="btn" id="submitBtn" type="submit">ثبت درخواست</button><div id="status" role="status"></div>
+</form>
+<div class="notice"><b>حریم خصوصی:</b> اطلاعات ثبت‌نام فقط برای مسئولان مجاز قابل مشاهده خواهد بود. کد ملی و تاریخ تولد برای تکمیل ثبت‌نام الزامی هستند؛ اطلاعات فقط برای مسئولان مجاز قابل مشاهده خواهد بود. این سامانه پس از اتصال به پایگاه داده و تنظیم دسترسی مدیر فعال می‌شود.</div>
+<details class="admin"><summary>ورود مسئول ثبت‌نام و پنل مدیریت</summary><div class="adminbox">
+<p class="hint">این بخش فقط برای مدیر سامانه است. پس از راه‌اندازی، مدیر با ایمیل و رمز عبور وارد می‌شود.</p>
+<div id="loginArea"><div class="adminrow"><input id="email" type="email" placeholder="ایمیل مدیر"><input id="password" type="password" placeholder="رمز عبور"><button class="smallbtn primary" id="loginBtn">ورود</button></div></div>
+<div id="dashboard" class="hidden"><div class="adminrow"><button class="smallbtn primary" id="refreshBtn">به‌روزرسانی فهرست</button><button class="smallbtn" id="exportBtn">دریافت خروجی Excel (CSV)</button><button class="smallbtn" id="logoutBtn">خروج</button></div><div id="count" class="hint"></div><div class="tablewrap"><table><thead><tr><th>نام</th><th>کد ملی</th><th>تولد</th><th>مذهب</th><th>پایه</th><th>زمان ثبت</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+</div></details>
+</section></main><footer>سامانه ثبت‌نام اعتکاف پسران تربت‌جام<br><strong>سازنده: دبیرستان شهید صیاد شیرازی</strong><br>طراح و اجراکننده: امیر ارسلان فروغیان</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* پس از ساخت پروژه Supabase، مقادیر زیر را جایگزین کنید. */
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
+const db = configured && window.supabase ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
+let currentFaith="اهل سنت", cachedRows=[];
+const tabs=[...document.querySelectorAll(".tab")], faith=document.getElementById("faith");
+tabs.forEach(t=>t.addEventListener("click",()=>{tabs.forEach(x=>x.classList.remove("active"));t.classList.add("active");currentFaith=t.dataset.faith;faith.value=currentFaith;}));
+const grade=document.getElementById("grade"), venue=document.getElementById("venue");
+grade.addEventListener("change",()=>venue.textContent=grade.value==="نهم"?"محل برگزاری پایه نهم: مهدیه.":grade.value?`محل برگزاری پایه ${grade.value}: پس از نهایی‌شدن اعلام می‌شود.`:"محل برگزاری پایه هفتم و هشتم پس از نهایی‌شدن اعلام می‌شود.");
+function status(msg,type="err"){const el=document.getElementById("status");el.textContent=msg;el.className=type;}
+document.getElementById("regForm").addEventListener("submit",async e=>{
+ e.preventDefault(); if(!db){status("سامانه هنوز به پایگاه داده متصل نشده است. ابتدا راه‌اندازی فایل راهنما را کامل کنید.");return;}
+ const national=document.getElementById("national").value.trim().replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d));
+ const birth=document.getElementById("birth").value.trim();
+ if(!/^\d{10}$/.test(national)){status("واردکردن کد ملی ۱۰ رقمی الزامی است.");return;}
+ if(!/^[0-9۰-۹]{4}\/[0-9۰-۹]{2}\/[0-9۰-۹]{2}$/.test(birth)){status("تاریخ تولد را به شکل سال/ماه/روز وارد کنید؛ مانند ۱۳۹۱/۰۵/۲۰.");return;}
+ const btn=document.getElementById("submitBtn");btn.disabled=true;btn.textContent="در حال ثبت...";
+ const payload={full_name:document.getElementById("fullname").value.trim(),national_id:national,birth_date_text:birth,faith:currentFaith,grade:grade.value};
+ const {error}=await db.from("registrations").insert(payload);
+ btn.disabled=false;btn.textContent="ثبت درخواست";
+ if(error){status("ثبت درخواست انجام نشد. لطفاً بعداً دوباره تلاش کنید.");console.error(error);return;}
+ e.target.reset();faith.value=currentFaith;grade.dispatchEvent(new Event("change"));status("درخواست شما با موفقیت ثبت شد. برای پیگیری، با مسئول ثبت‌نام تماس بگیرید.","ok");
+});
+async function showSession(){const {data}=await db.auth.getSession();const logged=!!data.session;document.getElementById("loginArea").classList.toggle("hidden",logged);document.getElementById("dashboard").classList.toggle("hidden",!logged);if(logged)loadRows();}
+document.getElementById("loginBtn").onclick=async()=>{if(!db){alert("اتصال پایگاه داده هنوز تنظیم نشده است.");return;}const {error}=await db.auth.signInWithPassword({email:document.getElementById("email").value,password:document.getElementById("password").value});if(error){alert("ورود انجام نشد. ایمیل و رمز عبور را بررسی کنید.");return;}showSession();};
+document.getElementById("logoutBtn").onclick=async()=>{await db.auth.signOut();showSession();};
+document.getElementById("refreshBtn").onclick=loadRows;
+async function loadRows(){const {data,error}=await db.from("registrations").select("full_name,national_id,birth_date_text,faith,grade,created_at").order("created_at",{ascending:false});if(error){alert("دریافت فهرست ممکن نشد. دسترسی مدیر را بررسی کنید.");return;}cachedRows=data||[];document.getElementById("count").textContent=`تعداد درخواست‌ها: ${cachedRows.length}`;document.getElementById("rows").innerHTML=cachedRows.map(r=>`<tr><td>${escapeHtml(r.full_name)}</td><td>${escapeHtml(r.national_id||"—")}</td><td>${escapeHtml(r.birth_date_text||"—")}</td><td>${escapeHtml(r.faith)}</td><td>${escapeHtml(r.grade)}</td><td>${new Date(r.created_at).toLocaleString("fa-IR")}</td></tr>`).join("");}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+document.getElementById("exportBtn").onclick=()=>{const cols=["نام و نام خانوادگی","کد ملی","تاریخ تولد","مذهب","پایه","زمان ثبت"];const data=cachedRows.map(r=>[r.full_name,r.national_id||"",r.birth_date_text||"",r.faith,r.grade,new Date(r.created_at).toLocaleString("fa-IR")]);const csv="\uFEFF"+[cols,...data].map(row=>row.map(v=>`"${String(v??"").replace(/"/g,'""')}"`).join(",")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));a.download="etekaf-registrations.csv";a.click();URL.revokeObjectURL(a.href);};
+if(db)showSession();
+</script>
+</body></html>
